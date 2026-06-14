@@ -33,8 +33,7 @@ CREATE TABLE `jobs`  (
   `created_time` datetime NOT NULL,
   `updated_time` datetime NOT NULL,
   PRIMARY KEY (`jobs_id`) USING BTREE,
-  INDEX `org_id`(`org_id` ASC) USING BTREE,
-  CONSTRAINT `jobs_ibfk_1` FOREIGN KEY (`org_id`) REFERENCES `organization` (`org_id`) ON DELETE RESTRICT ON UPDATE CASCADE
+  INDEX `org_id`(`org_id` ASC) USING BTREE
 ) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------

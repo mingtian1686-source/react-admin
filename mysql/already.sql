@@ -28,8 +28,7 @@ CREATE TABLE `already`  (
   `created_time` datetime NOT NULL,
   `updated_time` datetime NOT NULL,
   PRIMARY KEY (`id`) USING BTREE,
-  INDEX `announcement_id`(`announcement_id` ASC) USING BTREE,
-  CONSTRAINT `already_ibfk_1` FOREIGN KEY (`announcement_id`) REFERENCES `announcement` (`announcement_id`) ON DELETE RESTRICT ON UPDATE CASCADE
+  INDEX `announcement_id`(`announcement_id` ASC) USING BTREE
 ) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci ROW_FORMAT = DYNAMIC;
 
 -- ----------------------------
